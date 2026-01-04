@@ -1,59 +1,60 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+#Simple Task Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+This is a Laravel 11 based Task Management System developed as part of an Intern Assessment.The application provides a simple and user-friendly interface for managing daily tasks efficiently.It is designed to demonstrate core CRUD operations and basic task organization features using Laravel.
 
-## About Laravel
+##Project Description
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+A single-user web application that allows users to create, view, update, and delete tasks.
+Each task includes a title, description, priority level, and completion status.
+The system helps users organize their work efficiently by highlighting important tasks using priority-based ordering.It also provides search and filtering options to quickly locate and manage tasks.
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+##Technology Stack
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+•  Framework: Laravel 11 – Handles the MVC structure, routing, controllers, and backend logic.
+•  Language: PHP 8.2+ – Core backend programming language.
+•  Database: SQLite – Lightweight, file-based database used for storing tasks.
+•  Frontend: Blade Templates – Laravel’s templating engine for views and dynamic content.
+•  Styling: Bootstrap (via CDN) – Provides responsive and clean UI components.
+•  Routing & Controllers: Laravel Route & TaskController – Handles CRUD operations and priority-based task sorting.
+•  Validation: Laravel Request Validation – Ensures form data is validated before saving to the database.
+•  Server: Laravel Built-in Server – For local development and testing.
+•  Version Control: Git & GitHub – Tracks project changes and hosts the repository.
 
-## Learning Laravel
+#Core Features
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+•  Task Listing: View all tasks in a clean, sortable table.
+•  Add Task: Create new tasks with title, description, and priority (Low / Medium / High).
+•  Edit Task: Update task details, including title, description, priority, and status.
+•  Delete Task: Remove tasks from the system with confirmation.
+•  Status Tracking: Mark tasks as Pending or Completed.
+•  Priority-based Ordering: High-priority tasks appear at the top, medium in the middle, and low at the bottom.
+•  Search: Find tasks by title or description.
+•  Filtering: Filter tasks by status (All, Pending, Completed).
+•  Form Validation: Ensures required fields (title and priority) are filled before saving.
+•  Task Counts: Displays the number of Pending and Completed tasks.
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+#Setup Instructions
 
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
-
-### Premium Partners
-
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
-
-## Contributing
-
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
-
-## Code of Conduct
-
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Follow these steps to run the project locally:
+1. Clone the Repository
+git clone https://github.com/Sushankumar2134/task-manager.git
+cd task-manager
+2. Install Dependencies
+composer install
+3. Configure Environment
+•	Copy the example environment file:
+cp .env.example .env
+•	Generate the application key:
+php artisan key:generate
+4. Database Setup (SQLite)
+•	Create the SQLite database file:
+Windows (PowerShell):
+New-Item -Path database/database.sqlite -ItemType File
+Linux / macOS / Git Bash:
+touch database/database.sqlite
+•	Run the migrations to create the database tables:
+php artisan migrate
+5. Run the Application
+php artisan serve
+•	Open your browser and access the application at:
+http://127.0.0.1:8000
